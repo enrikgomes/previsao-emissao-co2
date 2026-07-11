@@ -1,0 +1,15 @@
+# Ambiente
+.env
+
+# Dados gerados (os CSVs de origem são versionados)
+dados/*.parquet
+
+# Jupyter
+.ipynb_checkpoints/
+__pycache__/
+
+# Relatórios gerados
+relatorios/
+
+# Sistema
+.DS_Store
