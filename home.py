@@ -287,7 +287,7 @@ with aba1:
         opacity=0.5,
         title="Emissão de CO<sub>2</sub> x Consumo combinado - Tipo de combustível",
         labels={
-            "combined_l_100_km": "Consumo combinado(1/100 km)",
+            "combined_l_100_km": "Consumo combinado (L/100 km)",
             "co2_emissions_g_km": "Emissão de CO<sub>2</sub> (g/km)"
         }        
     )
@@ -314,7 +314,7 @@ with aba1:
         opacity=0.5,
         title="Emissão de CO<sub>2</sub> x Consumo combinado - Classe de veículo",
         labels={
-            "combined_l_100_km": "Consumo combinado(1/100 km)",
+            "combined_l_100_km": "Consumo combinado (L/100 km)",
             "co2_emissions_g_km": "Emissão de CO<sub>2</sub> (g/km)"
         }     
     )
@@ -358,15 +358,15 @@ with aba2:
             widget_cilindros = st.selectbox("Cilindros", cilindros)
     
         widget_city = st.slider(
-            "Consumo urbano (1/100 km)",
+            "Consumo urbano (L/100 km)",
             **colunas_slider_min_max["city_l_100_km"]
         )
         widget_highway = st.slider(
-            "Consumo estradas (1/100 km)",
+            "Consumo estradas (L/100 km)",
             **colunas_slider_min_max["highway_l_100_km"]
         )
         widget_combined = st.slider(
-            "Consumo combinado (1/100 km)",
+            "Consumo combinado (L/100 km)",
             **colunas_slider_min_max["combined_l_100_km"]
         )
 
